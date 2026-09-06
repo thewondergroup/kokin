@@ -883,9 +883,12 @@ body.nav-scrolled::before {
   /* Lunch set card style */
   .lunch-set {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
     gap: 1.5rem;
     margin-top: 2rem;
+  }
+  .lunch-set.single-col {
+    grid-template-columns: 1fr;
   }
   .lunch-card {
     padding: 2rem;
@@ -1047,6 +1050,9 @@ body.nav-scrolled::before {
       align-items: flex-start;
       gap: 0.5rem;
     }
+    .lunch-set {
+      grid-template-columns: 1fr;
+    }
     .lunch-card {
       grid-template-columns: 1fr;
       gap: 1.5rem;
@@ -1137,6 +1143,8 @@ body.nav-scrolled::before {
 <div class="menu-tabs">
   <button class="tab-btn active" data-tab="alacarte">À La Carte <span class="jp-inline">献 立</span></button>
   <button class="tab-btn" data-tab="brunch">Bottomless Brunch <span class="jp-inline">昼 宴</span></button>
+  <button class="tab-btn" data-tab="lunch">Lunch Sets <span class="jp-inline">昼 定 食</span></button>
+  <button class="tab-btn" data-tab="ramen">Ramen <span class="jp-inline">拉 麺</span></button>
 </div>
 
 <!-- À LA CARTE -->
@@ -1162,7 +1170,7 @@ body.nav-scrolled::before {
       <p style="font-family: var(--f-display); font-size: 2rem; color: var(--ember); letter-spacing: 0.05em;">£65 per person</p>
     </div>
 
-    <div class="lunch-set">
+    <div class="lunch-set single-col">
       <div class="lunch-card">
         <div>
           <h3>Starter Platter of <em>Three</em></h3>
@@ -1196,7 +1204,7 @@ body.nav-scrolled::before {
           <h3>Bottomless <em>Drinks</em></h3>
           <ul>
             <li>Soft drinks</li>
-            <li>Japanese beers</li>
+            <li>Japanese beer</li>
             <li>Yves Duport sparkling wine</li>
             <li>House white / red / sake</li>
             <li>Gin tonic / mimosa / Blooming Dream mocktail</li>
@@ -1210,8 +1218,168 @@ body.nav-scrolled::before {
             <li>Sake aperol spritz</li>
             <li>Yuzu margarita</li>
             <li>Sake sour</li>
-            <li>Peach Splash mocktail</li>
+            <li>Mebuki Matcha Spritz mocktail</li>
           </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LUNCH SETS -->
+<div class="menu-panel" id="lunch">
+  <div class="menu-inner">
+    <div style="text-align: center; margin-bottom: 4rem;">
+      <h2 style="font-family: var(--f-display); font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight: 300; margin-bottom: 1rem;">Lunch <em style="font-style: italic; color: var(--ember);">Sets</em></h2>
+      <p style="font-family: var(--f-display); font-style: italic; font-size: 1.1rem; color: var(--ink-soft); max-width: 580px; margin: 0 auto 0.5rem; line-height: 1.6;">Weekday lunch service · 12–2pm</p>
+      <p style="font-family: var(--f-display); font-size: 1.1rem; color: var(--ash); letter-spacing: 0.05em; font-style: italic;">Full sets from £26</p>
+    </div>
+
+    <div class="lunch-set">
+      <div class="lunch-card">
+        <div>
+          <h3>Vegetable <em>Chirashi</em> Set</h3>
+          <ul>
+            <li>Vegetable chirashi</li>
+            <li>Vegetable tempura</li>
+            <li>Miso soup</li>
+          </ul>
+        </div>
+        <div class="price">£26</div>
+      </div>
+      <div class="lunch-card">
+        <div>
+          <h3><em>Unagi</em> Donburi</h3>
+          <ul>
+            <li>Unagi rice bowl</li>
+            <li>Miso soup</li>
+            <li>Pickles</li>
+          </ul>
+        </div>
+        <div class="price">£27</div>
+      </div>
+      <div class="lunch-card">
+        <div>
+          <h3>Grilled <em>Salmon</em> Set</h3>
+          <ul>
+            <li>Grilled salmon</li>
+            <li>Deep-fried chicken</li>
+            <li>Sashimi, 3 kinds</li>
+            <li>Japanese steamed rice</li>
+            <li>Miso soup</li>
+          </ul>
+        </div>
+        <div class="price">£28</div>
+      </div>
+      <div class="lunch-card">
+        <div>
+          <h3>Prawn <em>Tempura</em> Set</h3>
+          <ul>
+            <li>Prawn tempura</li>
+            <li>Deep-fried chicken</li>
+            <li>Sashimi, 3 kinds</li>
+            <li>Japanese steamed rice</li>
+            <li>Miso soup</li>
+          </ul>
+        </div>
+        <div class="price">£32</div>
+      </div>
+      <div class="lunch-card">
+        <div>
+          <h3><em>Nigiri</em> Sushi Set</h3>
+          <ul>
+            <li>Nigiri sushi (6 pcs)</li>
+            <li>Cucumber roll (3 pcs)</li>
+            <li>Prawn tempura</li>
+            <li>Miso soup</li>
+          </ul>
+        </div>
+        <div class="price">£32</div>
+      </div>
+      <div class="lunch-card">
+        <div>
+          <h3><em>Chirashi</em> Set</h3>
+          <ul>
+            <li>Chirashi don</li>
+            <li>Prawn tempura</li>
+            <li>Miso soup</li>
+          </ul>
+        </div>
+        <div class="price">£35</div>
+      </div>
+      <div class="lunch-card">
+        <div>
+          <h3>Grilled <em>Wagyu</em> Set</h3>
+          <ul>
+            <li>Grilled A5 wagyu</li>
+            <li>Deep-fried chicken</li>
+            <li>Sashimi, 3 kinds</li>
+            <li>Japanese steamed rice</li>
+            <li>Miso soup</li>
+          </ul>
+        </div>
+        <div class="price">£65</div>
+      </div>
+      <div class="lunch-card" style="background: var(--bone); border-color: var(--ember);">
+        <div>
+          <h3 style="color: var(--ember);">Special Lunch <em>Offer</em></h3>
+          <ul style="font-style: italic;">
+            <li style="font-family: var(--f-display); font-size: 1.1rem; color: var(--ink);">Tuna Curry Donburi</li>
+          </ul>
+        </div>
+        <div class="price">£8.50</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- RAMEN -->
+<div class="menu-panel" id="ramen">
+  <div class="menu-inner">
+    <div style="text-align: center; margin-bottom: 4rem;">
+      <h2 style="font-family: var(--f-display); font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight: 300; margin-bottom: 1rem;">Ramen at <em style="font-style: italic; color: var(--ember);">Kokin</em></h2>
+      <p style="font-family: var(--f-display); font-style: italic; font-size: 1.1rem; color: var(--ink-soft); max-width: 580px; margin: 0 auto; line-height: 1.6;">Four bowls, slow-built stocks, house noodles.</p>
+    </div>
+
+    <div class="menu-section" style="max-width: 720px; margin: 0 auto;">
+      <div class="menu-item">
+        <div>
+          <div class="name">Miso Chicken Ramen</div>
+        </div>
+        <div class="price">£10</div>
+      </div>
+      <div class="menu-item">
+        <div>
+          <div class="name"><em>Unagi</em> Ramen <span style="font-size:0.75rem; color: var(--ash);">(Japanese eel)</span></div>
+        </div>
+        <div class="price">£14</div>
+      </div>
+      <div class="menu-item">
+        <div>
+          <div class="name">Wood-fired <em>Wagyu</em> Beef Ramen</div>
+        </div>
+        <div class="price">£16</div>
+      </div>
+      <div class="menu-item">
+        <div>
+          <div class="name">Soft Shell <em>Crab</em> Ramen</div>
+        </div>
+        <div class="price">£16</div>
+      </div>
+
+      <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line);">
+        <p style="font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--ash); margin-bottom: 1rem;">Add-ons</p>
+        <div class="menu-item" style="padding: 0.5rem 0;">
+          <div>
+            <div class="name" style="font-size: 1rem;">Icelandic <em>Sea Urchin</em></div>
+          </div>
+          <div class="price" style="font-size: 1rem;">£9.50</div>
+        </div>
+        <div class="menu-item" style="padding: 0.5rem 0;">
+          <div>
+            <div class="name" style="font-size: 1rem;">Extra Ramen Egg</div>
+          </div>
+          <div class="price" style="font-size: 1rem;">£1</div>
         </div>
       </div>
     </div>
@@ -1422,7 +1590,7 @@ body.nav-scrolled::before {
         <p style="font-size: 0.75rem; color: var(--ash); margin-top: 2rem; font-style: italic; letter-spacing: 0.05em;">* Kokin Style nigiri is prepared with wood-fire smoked sushi rice</p>`;
     } else if (meta.key === 'Kokin Temaki Sushi') {
       body = items.map(renderStandardItem).join('') + `
-        <p style="font-size: 0.75rem; color: var(--ash); margin-top: 1rem; font-style: italic; letter-spacing: 0.05em;">TEMAE add-ons — Scallops £6 · Unagi £6.50 · Wagyu £15</p>`;
+        <p style="font-size: 0.75rem; color: var(--ash); margin-top: 1rem; font-style: italic; letter-spacing: 0.05em;">TEMAE add-ons — Scallops £6 · Unagi £6.50 · Icelandic Sea Urchin £9.50 · Wagyu £15</p>`;
     } else {
       body = items.map(renderStandardItem).join('');
     }
